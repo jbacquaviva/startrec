@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
     <channel>
         <title>Start-Rec</title>
-        <link>https://btctools.fr/startrecapp/appcast.xml</link>
+        <link>https://jbacquaviva.github.io/startrec/appcast.xml</link>
         <description>Mises à jour de Start-Rec</description>
         <language>fr</language>
         <item>
